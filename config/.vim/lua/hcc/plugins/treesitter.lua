@@ -1,10 +1,7 @@
 local M = {
   'nvim-treesitter/nvim-treesitter',
-  dependencies = {
-    'nvim-treesitter/playground',
-  },
   event = 'BufEnter',
-  main = 'nvim-treesitter.configs',
+  main = 'nvim-treesitter.config',
   opts = {
     -- ensure that all parsers are installed
     ensure_installed = 'all',
