@@ -34,7 +34,7 @@ die() {
 download_it() {
     local downloaded_file="$1"
 
-    curl -L -o ${downloaded_file} "https://github.com/neovim/neovim/releases/download/${nominal_version}/nvim.appimage" || return $?
+    curl -L -o ${downloaded_file} "https://github.com/neovim/neovim/releases/download/${nominal_version}/nvim-linux-x86_64.appimage" || return $?
     # Curl command may have successful exit status but produce a tiny file that says "Not Found".
     # So treat small file size as failure.
     if [[ $(stat --printf='%s' ${downloaded_file}) -lt 1000000 ]] ; then
